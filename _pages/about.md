@@ -26,6 +26,6 @@ I'm a sophomore at Stanford studying Computer Science on the Artificial Intellig
 
 This past summer I interned at MakerMods, a robotics startup. There I built [MakerModsLab](https://github.com/makermods-robotics/makermodslab), a platform for collecting data, training policies, and running inference on low-cost robot arms like the SO-101. I also cut MolmoAct2's end-to-end latency from 1.2 s to 0.5 s and deployed bimanual robot systems at Dream Labs. Before that, I built multimodal document-retrieval systems at AIZip. I currently do research in Stanford's Beel Lab, using AlphaFold 3 to study protein interaction interfaces.
 
-On my own, I'm studying the training dynamics of the Baby Dragon Hatchling (BDH) architecture and how LLM agents share information in multi-agent settings. Earlier, I published three first-author papers applying computer vision to Parkinson's gait assessment and honeybee health. The Parkinson's work received a First Award at Regeneron ISEF.
+On my own, I'm studying how LLM agents share information in multi-agent settings. Earlier, I published three first-author papers applying computer vision to Parkinson's gait assessment and honeybee health. The Parkinson's work received a First Award at Regeneron ISEF.
 
 I'm also vice president of the Stanford ICPC club.
